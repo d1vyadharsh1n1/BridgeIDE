@@ -1,0 +1,8 @@
+{
+  "id": "a30c1d5a-041e-4442-99d5-350bfb1456e0",
+  "roomName": "document-main.js",
+  "label": "Snapshot 2025-12-26T17:20:05.764Z",
+  "timestamp": 1766769605764,
+  "updateBase64": "AQbKmZr9AwAEAQdjb250ZW50C2ltcG9ydCBwYXRohMqZmv0DCgFshMqZmv0DCx07DQppbXBvcnQgZnM7DQoNCmNvbnNvbGUubG9nKITKmZr9AygBKcTKmZr9AyjKmZr9AykGc3VjZXNzhMqZmv0DKQE7AcqZmv0DAQsB",
+  "textContent": "import path;\r\nimport fs;\r\n\r\nconsole.log(sucess);"
+}

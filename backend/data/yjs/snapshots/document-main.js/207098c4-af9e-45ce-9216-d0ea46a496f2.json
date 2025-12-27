@@ -1,0 +1,8 @@
+{
+  "id": "207098c4-af9e-45ce-9216-d0ea46a496f2",
+  "roomName": "document-main.js",
+  "label": "Snapshot 2025-12-26T17:17:55.602Z",
+  "timestamp": 1766769475602,
+  "updateBase64": "AQevgKKECgAEAQdjb250ZW50IWNvbnNvbGUubG9nKCJIZWxsbywgQnJpZGdlSURFISIpO4SvgKKECiACDQrEr4CihAogr4CihAohAw0KacSvgKKECiWvgKKECiEGIHBvcnQgxK+AooQKK6+AooQKIRdtcG9ydCBleHByZXNzOw0KaW1wb3J0IMSvgKKECkKvgKKECiEBYcSvgKKECkOvgKKECiEkcGF0aDsNCg0KaW1wb3J0ZGpoZnNlYmYNCmFzbWdkdWllYmZvAa+AooQKAiYGQwE=",
+  "textContent": "console.log(\"Hello, BridgeIDE!\");\r\nimport express;\r\nimport path;\r\n\r\nimportdjhfsebf\r\nasmgduiebfo\r\n"
+}

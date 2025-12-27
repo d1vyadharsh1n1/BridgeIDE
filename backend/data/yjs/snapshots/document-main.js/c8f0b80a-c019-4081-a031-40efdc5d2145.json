@@ -1,0 +1,8 @@
+{
+  "id": "c8f0b80a-c019-4081-a031-40efdc5d2145",
+  "roomName": "document-main.js",
+  "label": "Snapshot 2025-12-26T17:11:04.195Z",
+  "timestamp": 1766769064195,
+  "updateBase64": "AQGvgKKECgAEAQdjb250ZW50I2NvbnNvbGUubG9nKCJIZWxsbywgQnJpZGdlSURFISIpOw0KAA==",
+  "textContent": "console.log(\"Hello, BridgeIDE!\");\r\n"
+}

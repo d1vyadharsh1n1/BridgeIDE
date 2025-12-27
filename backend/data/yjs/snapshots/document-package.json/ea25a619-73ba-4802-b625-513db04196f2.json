@@ -1,0 +1,8 @@
+{
+  "id": "ea25a619-73ba-4802-b625-513db04196f2",
+  "roomName": "document-package.json",
+  "label": "Snapshot 2025-12-26T17:13:53.320Z",
+  "timestamp": 1766769233320,
+  "updateBase64": "AQe2pse+DwAEAQdjb250ZW50DWNvbnNvbGUubG9nKCKEtqbHvg8MASLEtqbHvg8MtqbHvg8NB3N1Y2Nlc3OEtqbHvg8NEiIpOw0KY29uc29sZS5sb2coIoS2pse+DyYBIsS2pse+Dya2pse+DycHZmFpbHVyZYS2pse+DycbIik7DQosanNoZGZ1YlxsZWhmd2VnDQplamZ1Abamx74PAg0BJwE=",
+  "textContent": "console.log(\"success\");\r\nconsole.log(\"failure\");\r\n,jshdfub\\lehfweg\r\nejfu"
+}
